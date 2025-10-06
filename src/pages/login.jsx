@@ -1,5 +1,7 @@
 
+import { Link } from 'react-router-dom';
 import React, { useState } from 'react'
+
 
 function Login() {
  
@@ -67,12 +69,13 @@ const [username, setUsername] = useState('')
               </div>
             </div>
             {/* Submit Button */}
-            <button
+        <Link to={"/dashboard"}>   <button
               type="submit"
               className="mt-1 w-full select-none rounded-md bg-[#7C3AED] py-3 text-sm font-semibold text-white shadow-[0_6px_18px_rgba(124,58,237,0.35)] transition focus:outline-none focus:ring-4 focus:ring-[#C4B5FD]/50 hover:bg-[#6D28D9] active:translate-y-[1px]"
             >
               Log In
             </button>
+            </Link> 
          </form>
         </div>
       </div>
